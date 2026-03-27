@@ -1,0 +1,38 @@
+[project]
+name = "streamlit-generate-component"
+version = "0.1.0"
+description = "CLI to quickly scaffold custom Streamlit components (HTML, CSS, JS and Python) using st.components.v2.component"
+authors = [
+  { name = "Vinicius de Carvalho Barboza", email = "contato@cafecombug.com" }
+]
+readme = "README.md"
+requires-python = ">=3.8"
+dependencies = ["streamlit>=1.30"]
+license = { text = "MIT" }
+keywords = ["streamlit", "cli", "components", "scaffold", "components.v2", "st.components.v2"]
+classifiers = [
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.8",
+  "Programming Language :: Python :: 3.9",
+  "Programming Language :: Python :: 3.10",
+  "Programming Language :: Python :: 3.11",
+  "License :: OSI Approved :: MIT License",
+  "Operating System :: OS Independent",
+  "Environment :: Console",
+  "Intended Audience :: Developers",
+]
+
+[project.scripts]
+streamlit-generate-component = "streamlit_generate_component.cli:main"
+streamlit-gc = "streamlit_generate_component.cli:main"
+st-gc = "streamlit_generate_component.cli:main"
+
+[build-system]
+requires = ["setuptools"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["."]
+
+[project.urls]
+"Developer’s YouTube channel" = "https://www.youtube.com/@cafecombug"
