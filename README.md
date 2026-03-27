@@ -19,10 +19,10 @@ pip install streamlit-generate-component
 
 ## ⚡ Usage
 
-streamlit-generate-component my_component
-or
-streamlit-gc my_component
-or
+streamlit-generate-component my_component  
+or  
+streamlit-gc my_component  
+or  
 st-gc my_component
 
 This will generate:

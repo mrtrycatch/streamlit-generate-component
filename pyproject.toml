@@ -35,4 +35,5 @@ build-backend = "setuptools.build_meta"
 where = ["."]
 
 [project.urls]
+Repository = "https://github.com/mrtrycatch/streamlit-generate-component"
 "Developer’s YouTube channel" = "https://www.youtube.com/@cafecombug"
